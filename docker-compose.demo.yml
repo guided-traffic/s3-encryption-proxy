@@ -145,7 +145,7 @@ services:
 
   # Health check sidecar for distroless proxy (no curl/wget available)
   proxy-healthcheck:
-    image: alpine:3.24
+    image: alpine:3.25
     container_name: proxy-healthcheck
     depends_on:
       - s3-encryption-proxy
