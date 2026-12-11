@@ -1,3 +1,44 @@
+## [5.4.19](https://github.com/guided-traffic/s3-encryption-proxy/compare/v5.4.18...v5.4.19) (2026-12-11)
+
+
+## 📊 Quality Metrics
+
+![Coverage](https://img.shields.io/badge/coverage-93.3%25-brightgreen)
+![Go Version](https://img.shields.io/github/go-mod/go-version/guided-traffic/s3-encryption-proxy?logo=go)
+![Security](https://img.shields.io/badge/security-✅%20passed-green)
+![Linting](https://img.shields.io/badge/linting-✅%20passed-green)
+
+**Test Coverage**: 93.3% of code is covered by tests
+
+
+### Bug Fixes
+
+* **deps:** Update aws-sdk-go-v2 monorepo ([#438](https://github.com/guided-traffic/s3-encryption-proxy/issues/438)) ([338b557](https://github.com/guided-traffic/s3-encryption-proxy/commit/338b5573ae2961e1009f440d2468f2239cd46f1a))
+* **deps:** Update module golang.org/x/vuln to v1.11.0 ([#439](https://github.com/guided-traffic/s3-encryption-proxy/issues/439)) ([09c9b24](https://github.com/guided-traffic/s3-encryption-proxy/commit/09c9b2494caf03dfa20d448906b3211f307b028a))
+
+
+## 🐳 Docker Images
+
+This release is available as a Docker image:
+
+```bash
+# Latest version
+docker pull guidedtraffic/s3-encryption-proxy:latest
+
+# Specific version
+docker pull guidedtraffic/s3-encryption-proxy:5.4.19
+```
+
+**Supported platforms:** linux/amd64
+
+## 📥 Download Assets
+
+Pre-built binaries and coverage reports are attached to this release:
+- `s3-encryption-proxy-v5.4.19-linux-amd64` - Main proxy binary
+- `s3ep-keygen-v5.4.19-linux-amd64` - Key generation utility
+- `coverage-v5.4.19.out` - Coverage profile (Go format)
+- `coverage-v5.4.19.txt` - Coverage report (human readable)
+
 ## [5.4.18](https://github.com/guided-traffic/s3-encryption-proxy/compare/v5.4.17...v5.4.18) (2026-12-10)
 
 
