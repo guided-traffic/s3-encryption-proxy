@@ -1,3 +1,43 @@
+## [5.4.22](https://github.com/guided-traffic/s3-encryption-proxy/compare/v5.4.21...v5.4.22) (2026-12-17)
+
+
+## 📊 Quality Metrics
+
+![Coverage](https://img.shields.io/badge/coverage-93.3%25-brightgreen)
+![Go Version](https://img.shields.io/github/go-mod/go-version/guided-traffic/s3-encryption-proxy?logo=go)
+![Security](https://img.shields.io/badge/security-✅%20passed-green)
+![Linting](https://img.shields.io/badge/linting-✅%20passed-green)
+
+**Test Coverage**: 93.3% of code is covered by tests
+
+
+### Bug Fixes
+
+* **deps:** Update module github.com/aws/smithy-go to v1.31.1 ([#445](https://github.com/guided-traffic/s3-encryption-proxy/issues/445)) ([d11cb26](https://github.com/guided-traffic/s3-encryption-proxy/commit/d11cb2672c7121fafc326fc06bcd9b784b66e531))
+
+
+## 🐳 Docker Images
+
+This release is available as a Docker image:
+
+```bash
+# Latest version
+docker pull guidedtraffic/s3-encryption-proxy:latest
+
+# Specific version
+docker pull guidedtraffic/s3-encryption-proxy:5.4.22
+```
+
+**Supported platforms:** linux/amd64
+
+## 📥 Download Assets
+
+Pre-built binaries and coverage reports are attached to this release:
+- `s3-encryption-proxy-v5.4.22-linux-amd64` - Main proxy binary
+- `s3ep-keygen-v5.4.22-linux-amd64` - Key generation utility
+- `coverage-v5.4.22.out` - Coverage profile (Go format)
+- `coverage-v5.4.22.txt` - Coverage report (human readable)
+
 ## [5.4.21](https://github.com/guided-traffic/s3-encryption-proxy/compare/v5.4.20...v5.4.21) (2026-12-15)
 
 
