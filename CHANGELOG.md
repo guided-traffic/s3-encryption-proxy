@@ -1,3 +1,43 @@
+## [5.4.26](https://github.com/guided-traffic/s3-encryption-proxy/compare/v5.4.25...v5.4.26) (2026-12-21)
+
+
+## 📊 Quality Metrics
+
+![Coverage](https://img.shields.io/badge/coverage-93.3%25-brightgreen)
+![Go Version](https://img.shields.io/github/go-mod/go-version/guided-traffic/s3-encryption-proxy?logo=go)
+![Security](https://img.shields.io/badge/security-✅%20passed-green)
+![Linting](https://img.shields.io/badge/linting-✅%20passed-green)
+
+**Test Coverage**: 93.3% of code is covered by tests
+
+
+### Bug Fixes
+
+* **deps:** Update module github.com/go-viper/mapstructure/v2 to v2.6.0 ([#449](https://github.com/guided-traffic/s3-encryption-proxy/issues/449)) ([ca89b70](https://github.com/guided-traffic/s3-encryption-proxy/commit/ca89b70bb8c92d4a44784d72799ded892c72795f))
+
+
+## 🐳 Docker Images
+
+This release is available as a Docker image:
+
+```bash
+# Latest version
+docker pull guidedtraffic/s3-encryption-proxy:latest
+
+# Specific version
+docker pull guidedtraffic/s3-encryption-proxy:5.4.26
+```
+
+**Supported platforms:** linux/amd64
+
+## 📥 Download Assets
+
+Pre-built binaries and coverage reports are attached to this release:
+- `s3-encryption-proxy-v5.4.26-linux-amd64` - Main proxy binary
+- `s3ep-keygen-v5.4.26-linux-amd64` - Key generation utility
+- `coverage-v5.4.26.out` - Coverage profile (Go format)
+- `coverage-v5.4.26.txt` - Coverage report (human readable)
+
 ## [5.4.25](https://github.com/guided-traffic/s3-encryption-proxy/compare/v5.4.24...v5.4.25) (2026-12-20)
 
 
