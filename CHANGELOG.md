@@ -1,3 +1,44 @@
+## [5.4.27](https://github.com/guided-traffic/s3-encryption-proxy/compare/v5.4.26...v5.4.27) (2026-12-22)
+
+
+## 📊 Quality Metrics
+
+![Coverage](https://img.shields.io/badge/coverage-93.3%25-brightgreen)
+![Go Version](https://img.shields.io/github/go-mod/go-version/guided-traffic/s3-encryption-proxy?logo=go)
+![Security](https://img.shields.io/badge/security-✅%20passed-green)
+![Linting](https://img.shields.io/badge/linting-✅%20passed-green)
+
+**Test Coverage**: 93.3% of code is covered by tests
+
+
+### Bug Fixes
+
+* **deps:** Update hashicorp/vault Docker tag to v2.2.3 ([#450](https://github.com/guided-traffic/s3-encryption-proxy/issues/450)) ([34b101e](https://github.com/guided-traffic/s3-encryption-proxy/commit/34b101eded69f7bb3f42f86ffcbde70bb89e32a6))
+* **deps:** Update module github.com/aws/smithy-go to v1.32.0 ([#451](https://github.com/guided-traffic/s3-encryption-proxy/issues/451)) ([df4f24d](https://github.com/guided-traffic/s3-encryption-proxy/commit/df4f24d6f54baab730fc071ce368c2dec8906142))
+
+
+## 🐳 Docker Images
+
+This release is available as a Docker image:
+
+```bash
+# Latest version
+docker pull guidedtraffic/s3-encryption-proxy:latest
+
+# Specific version
+docker pull guidedtraffic/s3-encryption-proxy:5.4.27
+```
+
+**Supported platforms:** linux/amd64
+
+## 📥 Download Assets
+
+Pre-built binaries and coverage reports are attached to this release:
+- `s3-encryption-proxy-v5.4.27-linux-amd64` - Main proxy binary
+- `s3ep-keygen-v5.4.27-linux-amd64` - Key generation utility
+- `coverage-v5.4.27.out` - Coverage profile (Go format)
+- `coverage-v5.4.27.txt` - Coverage report (human readable)
+
 ## [5.4.26](https://github.com/guided-traffic/s3-encryption-proxy/compare/v5.4.25...v5.4.26) (2026-12-21)
 
 
