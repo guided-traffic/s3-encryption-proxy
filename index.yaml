@@ -4,8 +4,34 @@ entries:
   - annotations:
       category: Security
     apiVersion: v2
+    appVersion: 5.4.30
+    created: "2026-12-24T08:53:53.894393318Z"
+    description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
+      proxy
+    digest: f383ed0ebed50d08ec2eb62852969ced54f21369841729ddd028fcc8ab831c4e
+    home: https://github.com/guided-traffic/s3-encryption-proxy
+    keywords:
+    - s3
+    - encryption
+    - proxy
+    - security
+    - data-protection
+    kubeVersion: '>=1.34.0-0'
+    maintainers:
+    - email: info@s3ep.com
+      name: Guided Traffic Team
+    name: s3-encryption-proxy
+    sources:
+    - https://github.com/guided-traffic/s3-encryption-proxy
+    type: application
+    urls:
+    - https://guided-traffic.github.io/s3-encryption-proxy/s3-encryption-proxy-5.4.30.tgz
+    version: 5.4.30
+  - annotations:
+      category: Security
+    apiVersion: v2
     appVersion: 5.4.29
-    created: "2026-12-24T08:30:14.549329833Z"
+    created: "2026-12-24T08:53:53.890790442Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: e232aa532daf237ce6ce8d54ee0573af6d77caa9ffff1033f93c4a329ca4a6ed
@@ -31,7 +57,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.28
-    created: "2026-12-24T08:30:14.546914436Z"
+    created: "2026-12-24T08:53:53.888934761Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 3727b056a7f1f1c025290d8c7ac13e86c833b6fcda096418be4d0c8bd47f7c53
@@ -57,7 +83,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.27
-    created: "2026-12-24T08:30:14.544982262Z"
+    created: "2026-12-24T08:53:53.886215972Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 50ba064626d086f404bf0b48881efcee56f61d301e9cae162c7164c3f81e8025
@@ -83,7 +109,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.26
-    created: "2026-12-24T08:30:14.542660973Z"
+    created: "2026-12-24T08:53:53.883694066Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 4530a5a1fea195ee2fc281f93491b515cb024eb9e3cb09d27b55b6398180e5c2
@@ -109,7 +135,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.25
-    created: "2026-12-24T08:30:14.54044397Z"
+    created: "2026-12-24T08:53:53.881790434Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 86c1cb040a4b077293c59e72f2225635f5b02557fa1745e5171da3dbab044a14
@@ -135,7 +161,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.24
-    created: "2026-12-24T08:30:14.538096591Z"
+    created: "2026-12-24T08:53:53.879905358Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: ff4dc465735c1973c92b36c3036cbbc4803032f4272316ffbe8f52017437efed
@@ -161,7 +187,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.23
-    created: "2026-12-24T08:30:14.53434604Z"
+    created: "2026-12-24T08:53:53.878112556Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 9c0cfb9642b347d173a0ed8152ad8b782f09cf1f20507b72a10f3a7b12867b5e
@@ -187,7 +213,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.22
-    created: "2026-12-24T08:30:14.532584128Z"
+    created: "2026-12-24T08:53:53.876042992Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 807129ae1920a49aafae7f51b44c05f72e2ebb40cff38f6d327bf47780bf0eb2
@@ -213,7 +239,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.21
-    created: "2026-12-24T08:30:14.530855891Z"
+    created: "2026-12-24T08:53:53.874270128Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 62275c852adda6963081954d0117ec5ca231b4f5d100ef90750d82706216ab43
@@ -239,7 +265,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.20
-    created: "2026-12-24T08:30:14.529015801Z"
+    created: "2026-12-24T08:53:53.871692455Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 53774d4d30d17f66786765970fb378ee849c3085b26d6f47347833bd2b01d606
@@ -265,7 +291,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.19
-    created: "2026-12-24T08:30:14.525318621Z"
+    created: "2026-12-24T08:53:53.867683693Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 3482ca461496b63d206205d377b6963fa95ad9496df2065d23d4935096e695a4
@@ -291,7 +317,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.18
-    created: "2026-12-24T08:30:14.522883545Z"
+    created: "2026-12-24T08:53:53.865996781Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 1ce8d56cefefb166910ef4a70ee6eb6e4f956d7d9f3a9c92102d705110fcdf1c
@@ -317,7 +343,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.17
-    created: "2026-12-24T08:30:14.519800486Z"
+    created: "2026-12-24T08:53:53.864251287Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 07e87f5aaa35bd4befc4ecaaf184e17d8fcfd5c96286ba7c70b55c85f3792957
@@ -343,7 +369,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.16
-    created: "2026-12-24T08:30:14.517731203Z"
+    created: "2026-12-24T08:53:53.862363678Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: ca2ca1806e0a9fe4ae4653a3a6b92d564569ac509c9bdc016be0b9ba56ec9bce
@@ -369,7 +395,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.15
-    created: "2026-12-24T08:30:14.51576769Z"
+    created: "2026-12-24T08:53:53.860581425Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 6aa403fc7a3f8de298de88dd75e5c65ca03eb2fb711d4ac7452dabbcfc9b78bc
@@ -395,7 +421,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.14
-    created: "2026-12-24T08:30:14.51377412Z"
+    created: "2026-12-24T08:53:53.857649064Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 434ac89e9512c8dbfc32cd1d82ec25acbad2c5f866cde181431cee3932608ade
@@ -421,7 +447,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.12
-    created: "2026-12-24T08:30:14.511989466Z"
+    created: "2026-12-24T08:53:53.85545313Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 56fd08ace1674940780f4cc98a788ad9929d3c7e868679c90d23079b6c9a9787
@@ -447,7 +473,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.11
-    created: "2026-12-24T08:30:14.509856051Z"
+    created: "2026-12-24T08:53:53.853591209Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 89c5bc39ca72a901ce31cf0f02d2d3a93e516483a347a318dea9cd8e25741b6c
@@ -473,7 +499,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.10
-    created: "2026-12-24T08:30:14.506060685Z"
+    created: "2026-12-24T08:53:53.851956435Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 08bfdc8944f9660e286e8202aa675ca6169c1379f441947e28e32e81b6d5cfd2
@@ -499,7 +525,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.9
-    created: "2026-12-24T08:30:14.562743938Z"
+    created: "2026-12-24T08:53:53.905820956Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 7eee37f11a77c1ee5071198a2a8182d481fd8fd097590d4b7844b43c43602c61
@@ -525,7 +551,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.8
-    created: "2026-12-24T08:30:14.560900512Z"
+    created: "2026-12-24T08:53:53.903806005Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 6fdf9c1c59f87fed6f4be02f9509ea474c0413e0f0195c23dd4b47bcdf35b92f
@@ -551,7 +577,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.7
-    created: "2026-12-24T08:30:14.55894771Z"
+    created: "2026-12-24T08:53:53.900895454Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: a6e08a00c88e5713da6a2477d0bf6fb7de294696385273984974ebfad8cfe051
@@ -577,7 +603,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.6
-    created: "2026-12-24T08:30:14.557002762Z"
+    created: "2026-12-24T08:53:53.898402562Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 4d2fb11266f8b3cd9ffbfc4db9cfce3c3518370162902d757bf6dd9bcd72a40e
@@ -603,7 +629,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.5
-    created: "2026-12-24T08:30:14.554910766Z"
+    created: "2026-12-24T08:53:53.896162366Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 7fd1e05f72e0f256af7c693df61d1bd58c84bd4fe6a28da2bafd0149015d2901
@@ -629,7 +655,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.3
-    created: "2026-12-24T08:30:14.55147486Z"
+    created: "2026-12-24T08:53:53.892506039Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: f31563f1a3ccc0de1c785051312fc309f177f882516dd12dff361023b60df7e6
@@ -655,7 +681,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.2
-    created: "2026-12-24T08:30:14.527135686Z"
+    created: "2026-12-24T08:53:53.869480011Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 0874ccc9ed8eefdbc9b2f143ff5a69f2ec3bcd036ee981dced2e008526c886cb
@@ -681,7 +707,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.1
-    created: "2026-12-24T08:30:14.504091772Z"
+    created: "2026-12-24T08:53:53.850188639Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 07d40ebd911282e09012b5f693dfdb5a628b044b7e8d21ff7b10294fe237ce87
@@ -707,7 +733,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.4.0
-    created: "2026-12-24T08:30:14.50180096Z"
+    created: "2026-12-24T08:53:53.848370139Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: f6d07c7a42357bd5f6b37f102151615fdf4b9780db755d83a6b3b41674ba6c48
@@ -733,7 +759,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.3.2
-    created: "2026-12-24T08:30:14.499127435Z"
+    created: "2026-12-24T08:53:53.846362111Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 32cec61468050a181bdcd8ddcea298a527b34fb7f2c8e748932e7c4fc2c8965a
@@ -759,7 +785,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.3.1
-    created: "2026-12-24T08:30:14.496960969Z"
+    created: "2026-12-24T08:53:53.843165281Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 8769741add707203098364a6318ff3328287b12894fb65368a0769c06614d602
@@ -785,7 +811,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.3.0
-    created: "2026-12-24T08:30:14.494821092Z"
+    created: "2026-12-24T08:53:53.841168043Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: aa19898202e692edfc9cad6ce9d13f87349a94dbce5cf83c78bf722812517066
@@ -811,7 +837,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.2.1
-    created: "2026-12-24T08:30:14.492576177Z"
+    created: "2026-12-24T08:53:53.839170265Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 7dead34d4fa6e6a5fdf4974ddab31259f60a52bb77f1a1d9c8e93cdc4513e06a
@@ -837,7 +863,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.2.0
-    created: "2026-12-24T08:30:14.48895Z"
+    created: "2026-12-24T08:53:53.836853153Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 9e01a0a567faf4366ccbbf21947eea656eeeabdabc59f58a7c61c541141f36fe
@@ -863,7 +889,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.1.19
-    created: "2026-12-24T08:30:14.46879506Z"
+    created: "2026-12-24T08:53:53.816356007Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: b7f9876c73b7528b95cbcb72e9ba092f4bbc619f853e848c07f706f28640665e
@@ -889,7 +915,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.1.18
-    created: "2026-12-24T08:30:14.466913Z"
+    created: "2026-12-24T08:53:53.812849793Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: f5b0a472ce906c1127b28466a47996eb6e1ea5d7af131bfb0e72e4ba6c314cec
@@ -915,7 +941,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.1.17
-    created: "2026-12-24T08:30:14.464224878Z"
+    created: "2026-12-24T08:53:53.811006556Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: cbbd3c441b3eb3846240660f7f25e0fb9ae60757df456a798caca81c3806d9a5
@@ -941,7 +967,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.1.16
-    created: "2026-12-24T08:30:14.460276471Z"
+    created: "2026-12-24T08:53:53.809176022Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 53da7e9c62ace903ffcbce59f54d7ef56e7ba8b43a9a1e95fd007254bd42aedb
@@ -967,7 +993,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.1.15
-    created: "2026-12-24T08:30:14.457943711Z"
+    created: "2026-12-24T08:53:53.807322847Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: ed6de141fe4257e2d555e8866fc54b2357af21680bb4d6189ba3b41d57e4bbc7
@@ -993,7 +1019,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.1.14
-    created: "2026-12-24T08:30:14.455718613Z"
+    created: "2026-12-24T08:53:53.805425107Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 61b19101a79ea7ddab5497ca1841a058d9785805b2b57a9f57ad2c7cfdd95613
@@ -1019,7 +1045,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.1.13
-    created: "2026-12-24T08:30:14.453156859Z"
+    created: "2026-12-24T08:53:53.803489505Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 1bcfe6fb69cc28f0c5cc08118be11e51df6275935d2e499dd360fc47ab4eba70
@@ -1045,7 +1071,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.1.12
-    created: "2026-12-24T08:30:14.45127471Z"
+    created: "2026-12-24T08:53:53.80039637Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 9b4e3cb0ce9e72d5543ed8ed7b6be597420194101f7ef3d18d63564f51581a76
@@ -1071,7 +1097,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.1.11
-    created: "2026-12-24T08:30:14.447395695Z"
+    created: "2026-12-24T08:53:53.798590855Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 7a81f3d9ea4a8f2ccf03dfcba670d0ecfe905718db0407ab3ed8ee6fe2fe1532
@@ -1097,7 +1123,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.1.10
-    created: "2026-12-24T08:30:14.445308458Z"
+    created: "2026-12-24T08:53:53.796667266Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 911448407a01f589d44a05ada3c53b3ec55906483e232402cbf8bc999b2ef812
@@ -1123,7 +1149,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.1.9
-    created: "2026-12-24T08:30:14.487095694Z"
+    created: "2026-12-24T08:53:53.834517497Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: d48b72c2db09621c1241f8ce36c1e49e1c4c16e454bec8cc27f14ccd50e53011
@@ -1149,7 +1175,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.1.8
-    created: "2026-12-24T08:30:14.485140557Z"
+    created: "2026-12-24T08:53:53.832190908Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 18cfbcc5c030fb49e6c3a12cef5889d17c00a4ae4218c574c267007a9065ac6e
@@ -1175,7 +1201,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.1.7
-    created: "2026-12-24T08:30:14.483063139Z"
+    created: "2026-12-24T08:53:53.828459459Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 940ff66f725f03b72c947be5f819753496b5ab66bf7f4901711d5bf86fa7969b
@@ -1201,7 +1227,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.1.6
-    created: "2026-12-24T08:30:14.480978006Z"
+    created: "2026-12-24T08:53:53.826565446Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: ec6f3ca1e0d3e82bf2d6718267027cd6a7761b4175931d5f81ac58712f484532
@@ -1227,7 +1253,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.1.5
-    created: "2026-12-24T08:30:14.478876773Z"
+    created: "2026-12-24T08:53:53.824667566Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 4d333249738620ee08ec853e8786e58b94f507455b9910118b4a294e0bac9ada
@@ -1253,7 +1279,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.1.4
-    created: "2026-12-24T08:30:14.474995765Z"
+    created: "2026-12-24T08:53:53.822769315Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: ce908b79a51337ec0573770e9f8f2e77db7761e759fa5961c9dbba4c4ebc7be6
@@ -1279,7 +1305,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.1.3
-    created: "2026-12-24T08:30:14.472904771Z"
+    created: "2026-12-24T08:53:53.820607216Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: b4f26394f556591b472693b1dfc0cb47c86e4ad936d26b1fe02d5f048871a3ee
@@ -1305,7 +1331,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.1.2
-    created: "2026-12-24T08:30:14.470989078Z"
+    created: "2026-12-24T08:53:53.818584661Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: fdcd7ffadccefff20fdc78a9ace29e79268c601ba6f3f90162c17c87acb1e910
@@ -1331,7 +1357,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.1.1
-    created: "2026-12-24T08:30:14.442782602Z"
+    created: "2026-12-24T08:53:53.794633108Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: d6dce6e7fe511e3f85eb75f578f2a4166411e140b7a1e749db7009581d98987f
@@ -1357,7 +1383,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.1.0
-    created: "2026-12-24T08:30:14.44072391Z"
+    created: "2026-12-24T08:53:53.792712555Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: c3bf331dbc7e2937f831bfc552a6160f67850d7ac7cb4899df0756e576556e1c
@@ -1383,7 +1409,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.0.2
-    created: "2026-12-24T08:30:14.438468925Z"
+    created: "2026-12-24T08:53:53.790718985Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: d0a50a7723b32cf97e8d06420a6dda92f590ca59ae30a3145ae92806313759d3
@@ -1408,7 +1434,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.0.1
-    created: "2026-12-24T08:30:14.436658081Z"
+    created: "2026-12-24T08:53:53.788715455Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 0c78d22b1806141ae81b8e6d7e17943e515f60b68d8c24548f73574dd0f06392
@@ -1433,7 +1459,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 5.0.0
-    created: "2026-12-24T08:30:14.434460065Z"
+    created: "2026-12-24T08:53:53.785735063Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 3f63ca4792e510d2562e8bd1bc84658a0da534516e8cf1b5b235d0e44de39964
@@ -1458,7 +1484,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 4.0.3
-    created: "2026-12-24T08:30:14.431466635Z"
+    created: "2026-12-24T08:53:53.784079009Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: ee60a434b9c1b03ea322d3efcbfd9a5e7fd0b70fbf06c030e9bbbe050d5801ae
@@ -1483,7 +1509,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 4.0.2
-    created: "2026-12-24T08:30:14.430048774Z"
+    created: "2026-12-24T08:53:53.78302475Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 171ed62152dc5e08cdb2ce3ef73c07f98b32f5e32fbf5d24d297efeed7bda4d9
@@ -1508,7 +1534,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 4.0.1
-    created: "2026-12-24T08:30:14.428774725Z"
+    created: "2026-12-24T08:53:53.781968137Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: f63f3b1956a66af9ffabe0d6ad83cfb5a7aedbe2601820bae7107b8b29d824a8
@@ -1533,7 +1559,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 4.0.0
-    created: "2026-12-24T08:30:14.427355642Z"
+    created: "2026-12-24T08:53:53.780873292Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: fdf1e7195dddab9922d43731c1dd94a4f7958d85a2d07070b01a92f9f9cd2be7
@@ -1558,7 +1584,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.57
-    created: "2026-12-24T08:30:14.419072549Z"
+    created: "2026-12-24T08:53:53.773954479Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 206f3969633c0b22939b56db104f8e2e2da5e2f9eebb88c9e7059102e765d778
@@ -1583,7 +1609,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.56
-    created: "2026-12-24T08:30:14.4174655Z"
+    created: "2026-12-24T08:53:53.772602789Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: aeb56081aa2d577cb6c0c1f7cdc0a5c351f0490c5e82ac209cf91c947888137d
@@ -1608,7 +1634,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.55
-    created: "2026-12-24T08:30:14.416038351Z"
+    created: "2026-12-24T08:53:53.771365426Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: eb1b3b8a85fcf15395c66ecf29165cb8157af837dc1c28fccd0004ce004ee2b6
@@ -1633,7 +1659,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.54
-    created: "2026-12-24T08:30:14.414834786Z"
+    created: "2026-12-24T08:53:53.770272043Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 99a7d60b5dc641877c3f0f246a99a3f9ff01b72fd509a3c1daa97a22f6171c83
@@ -1658,7 +1684,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.53
-    created: "2026-12-24T08:30:14.413585633Z"
+    created: "2026-12-24T08:53:53.769074063Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 242d53b3152b8c297dea6c723ccc597b8ca00bf761178d7350ce20a4f2356650
@@ -1683,7 +1709,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.52
-    created: "2026-12-24T08:30:14.412385394Z"
+    created: "2026-12-24T08:53:53.767830608Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 2f07c1aff76b1cccfd687ba5084fcd4a0859b4ff012f89867da4902c85272ca5
@@ -1708,7 +1734,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.51
-    created: "2026-12-24T08:30:14.411015083Z"
+    created: "2026-12-24T08:53:53.766499837Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: dd003e1810887f111aeba8cd458a5109357c0adb862cd2deb2461a3d79fa8c16
@@ -1733,7 +1759,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.50
-    created: "2026-12-24T08:30:14.409751533Z"
+    created: "2026-12-24T08:53:53.765343936Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 5ac0f80b8c2140970ff9e9d9c7525b3e52c3d233ce1b531db9cc823efecb4358
@@ -1758,7 +1784,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.49
-    created: "2026-12-24T08:30:14.406921472Z"
+    created: "2026-12-24T08:53:53.762431883Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 03448417497d8015c64c1ee0227993e212d6e56890c56cdacf17f04154eaa0a8
@@ -1783,7 +1809,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.48
-    created: "2026-12-24T08:30:14.404252736Z"
+    created: "2026-12-24T08:53:53.760285895Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: baa6bd9c255957f5705c9182947ff5c415d5a93148fd261578f74d73cfff56bf
@@ -1808,7 +1834,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.47
-    created: "2026-12-24T08:30:14.40309679Z"
+    created: "2026-12-24T08:53:53.759250852Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 1a7b63b5669e017d9c9c0d2a23c8ff910ae7ccf82fb95c0de4d70d6ffd410dc0
@@ -1833,7 +1859,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.46
-    created: "2026-12-24T08:30:14.401850774Z"
+    created: "2026-12-24T08:53:53.75815771Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 1ca8167469730882bdb0a0e7707580b8278d20c166f378cb0e12670baa83491d
@@ -1858,7 +1884,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.45
-    created: "2026-12-24T08:30:14.400507825Z"
+    created: "2026-12-24T08:53:53.757112008Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: b70ba097e9dbdfd71ca69ca372d86470dcf19ae5b2101cd06a76dcef614dd9e8
@@ -1883,7 +1909,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.44
-    created: "2026-12-24T08:30:14.398906647Z"
+    created: "2026-12-24T08:53:53.756055244Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 33bd4aa1f2f233e24e5d11eaf22c6f9961437c765693c153110a999eddd7afd2
@@ -1908,7 +1934,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.43
-    created: "2026-12-24T08:30:14.397613883Z"
+    created: "2026-12-24T08:53:53.754910644Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: b8b88094da3c7cb2f93176b6b90d8857c23f288885e05b088536beeed828d88f
@@ -1933,7 +1959,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.42
-    created: "2026-12-24T08:30:14.396259621Z"
+    created: "2026-12-24T08:53:53.753799559Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: fe04e51d26f447e7c727275e82489f40992fc8421d972639c6c047fd12bc7d99
@@ -1958,7 +1984,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.41
-    created: "2026-12-24T08:30:14.394683111Z"
+    created: "2026-12-24T08:53:53.752583044Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 65fd5b61512fa4a2976d5bcd5f9ef7d13a468bc86a3cc341058eccfe72fb63fe
@@ -1983,7 +2009,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.38
-    created: "2026-12-24T08:30:14.392087623Z"
+    created: "2026-12-24T08:53:53.749100383Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 787cdc398cfcc7b657778ab1b059ffc8f24962ff31921ec5a52e06500ffbec27
@@ -2008,7 +2034,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.37
-    created: "2026-12-24T08:30:14.38931472Z"
+    created: "2026-12-24T08:53:53.747875894Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 73f8fae5df35c39cfe1b9fc7e001bf9d2c87a294decb9698893b4265c7d6bf41
@@ -2033,7 +2059,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.36
-    created: "2026-12-24T08:30:14.387963744Z"
+    created: "2026-12-24T08:53:53.746805745Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 04765be3909a08fd113e18cb145b3d9db477ad18107fe6577016d75196a4fed9
@@ -2058,7 +2084,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.35
-    created: "2026-12-24T08:30:14.386529673Z"
+    created: "2026-12-24T08:53:53.745709437Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 20ba874432378ea67e2f26398939db52861f9c756ab291759bd1c78abbbb856c
@@ -2083,7 +2109,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.34
-    created: "2026-12-24T08:30:14.385243511Z"
+    created: "2026-12-24T08:53:53.744463156Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: abb09f6bb75e224e3a71f4f33c07a9036fa72c48ae56bdbb39dced4eb427ace7
@@ -2108,7 +2134,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.33
-    created: "2026-12-24T08:30:14.384007835Z"
+    created: "2026-12-24T08:53:53.742918212Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: d933cafd4a2b7d3059bb8ef67918e17f85d9db4b7618c9e28598fcb8e3ac9206
@@ -2133,7 +2159,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.32
-    created: "2026-12-24T08:30:14.382527506Z"
+    created: "2026-12-24T08:53:53.741812896Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 426a7c96f2649613f17740095dcefb091cd31165507ba3aa124333c99054812d
@@ -2158,7 +2184,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.31
-    created: "2026-12-24T08:30:14.380998414Z"
+    created: "2026-12-24T08:53:53.74068514Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 1eab431679b11eabce2d9ed4d3518fb46bccfb72843627a714665c957b9a7516
@@ -2183,7 +2209,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.30
-    created: "2026-12-24T08:30:14.379822441Z"
+    created: "2026-12-24T08:53:53.739006162Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 98238767dccde14ea4916c19a09812728ad2c662e3a0f57bfbbe9905f4c60827
@@ -2208,7 +2234,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.29
-    created: "2026-12-24T08:30:14.375077719Z"
+    created: "2026-12-24T08:53:53.735952131Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 708dd5bfac84a892c3da7be94410585c489d1da049f78edcb201325df3e4a100
@@ -2233,7 +2259,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.28
-    created: "2026-12-24T08:30:14.373680828Z"
+    created: "2026-12-24T08:53:53.734823431Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 005f352f1b01862f5e855b9c79ddfa161fd5e77eb800718f4e1251785b60b09b
@@ -2258,7 +2284,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.27
-    created: "2026-12-24T08:30:14.372462313Z"
+    created: "2026-12-24T08:53:53.733718607Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 0bcdd821b05c31e8aee09ac17a38ebeb126007762586469931fec06fb66ea280
@@ -2283,7 +2309,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.24
-    created: "2026-12-24T08:30:14.371178956Z"
+    created: "2026-12-24T08:53:53.732680699Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: a74a5e7ded201b3ebd7fe4c144cb7937abbe3ffdd0a28253aa8aedf8377e9a91
@@ -2308,7 +2334,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.23
-    created: "2026-12-24T08:30:14.369851466Z"
+    created: "2026-12-24T08:53:53.731604971Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 18ef84a089b43166f5c3db88b26c5bf394bd1d36c9fc9989b074341dd0e3f7e0
@@ -2333,7 +2359,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.22
-    created: "2026-12-24T08:30:14.368419659Z"
+    created: "2026-12-24T08:53:53.730328663Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: ce9be20b4237652022609390c05fb54f35b4444fcc305a26ebcf054b904db41a
@@ -2358,7 +2384,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.21
-    created: "2026-12-24T08:30:14.366932286Z"
+    created: "2026-12-24T08:53:53.729004154Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: ff2799e1019e042ff11db90cc297f67469144bd04cb7e6b81323633bc87843b5
@@ -2383,7 +2409,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.20
-    created: "2026-12-24T08:30:14.365577655Z"
+    created: "2026-12-24T08:53:53.727864183Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: a61eed2ab825c0fb9cded70594e07b5123c343214f3cf5653fd0203513943c46
@@ -2408,7 +2434,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.19
-    created: "2026-12-24T08:30:14.362712077Z"
+    created: "2026-12-24T08:53:53.723906638Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 57fcb891681850f36594895c59be8e28b7338bfe7c8690fb7fb7955caa504195
@@ -2433,7 +2459,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.18
-    created: "2026-12-24T08:30:14.359936729Z"
+    created: "2026-12-24T08:53:53.722358878Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: f4ea47a9d21e8f4ad286ad0dd60a8e24fec8a8b0b908f23c0edfaa8ec17e1327
@@ -2458,7 +2484,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.17
-    created: "2026-12-24T08:30:14.35844643Z"
+    created: "2026-12-24T08:53:53.720862285Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: a696f6f3395d460e9bb9dac27b539e9df61506670ad5aedac868344800bc0171
@@ -2483,7 +2509,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.16
-    created: "2026-12-24T08:30:14.357077302Z"
+    created: "2026-12-24T08:53:53.719408302Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 8790cdc10a6ad5de0d26d3d1df4b1726f47491ce40340ab2bec769f4462dea30
@@ -2508,7 +2534,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.15
-    created: "2026-12-24T08:30:14.355589078Z"
+    created: "2026-12-24T08:53:53.717933249Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: fd88766fc71d63467ca573902ef177913c181b606849ad9d2737daea0ac6aef8
@@ -2533,7 +2559,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.14
-    created: "2026-12-24T08:30:14.354379611Z"
+    created: "2026-12-24T08:53:53.716824067Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: f8676abdb64c01320b884a61155c0fcb3290c6f467e9487dd53537741cdec40e
@@ -2558,7 +2584,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.13
-    created: "2026-12-24T08:30:14.353071627Z"
+    created: "2026-12-24T08:53:53.715774227Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 3280b37d28d6d5aea7033e8f89b5b7290505cffb348e2ac75e3f1dabfd7ffe29
@@ -2583,7 +2609,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.12
-    created: "2026-12-24T08:30:14.351865737Z"
+    created: "2026-12-24T08:53:53.714617084Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 5d0af4a6b583e021f8e28b43426d29fe8c4af87a3fce3d306a6150a4702a1e0b
@@ -2608,7 +2634,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.11
-    created: "2026-12-24T08:30:14.350540921Z"
+    created: "2026-12-24T08:53:53.713297595Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 8752679b3cc56398cf707d919f141494803b944bdda5ebf41f2fcf56ba40d72b
@@ -2633,7 +2659,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.10
-    created: "2026-12-24T08:30:14.348873248Z"
+    created: "2026-12-24T08:53:53.710450755Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 0a8b2e8120ed2420962d971d03471f3abcbb3a0848f785d9c6909aaafbc16089
@@ -2658,7 +2684,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.9
-    created: "2026-12-24T08:30:14.425895309Z"
+    created: "2026-12-24T08:53:53.779809434Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 9c1574a7afdb872f8cdf388b304460ba2c297b0acbda5238255ef1a723b30b77
@@ -2683,7 +2709,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.8
-    created: "2026-12-24T08:30:14.424701243Z"
+    created: "2026-12-24T08:53:53.778684743Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 851a1b41d0f48d09110231077b6bb9b80c7e047c1706336cf74f3f2cbd8a811b
@@ -2708,7 +2734,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.7
-    created: "2026-12-24T08:30:14.423460997Z"
+    created: "2026-12-24T08:53:53.777577744Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: c2464e331f427087c6249b290bba17bf969a6392c557563c61c535222e456ea9
@@ -2733,7 +2759,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.6
-    created: "2026-12-24T08:30:14.422065308Z"
+    created: "2026-12-24T08:53:53.776444787Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 1b067ec7231dbde28ef468e84620affef0a68622d290d3bda37faf0da8adbe8f
@@ -2758,7 +2784,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.5
-    created: "2026-12-24T08:30:14.40844308Z"
+    created: "2026-12-24T08:53:53.764066416Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 7ba37b00ed9588d81a3d66f1c725b09660c9656362c056d949e07a32337e3e9e
@@ -2783,7 +2809,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.4
-    created: "2026-12-24T08:30:14.393197812Z"
+    created: "2026-12-24T08:53:53.750187194Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: a63a3f3e16fde207eb7b46562b7ca602d340d2c284ab9747e3607cf0e5db029e
@@ -2808,7 +2834,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.3
-    created: "2026-12-24T08:30:14.378025764Z"
+    created: "2026-12-24T08:53:53.737010016Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 5811e613150eb93d96b371d9d78c5a2cc8e41fb09fc5294bc3f76c161c23a33b
@@ -2833,7 +2859,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.2
-    created: "2026-12-24T08:30:14.364326629Z"
+    created: "2026-12-24T08:53:53.725355962Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 54a8a0280e47c1db09de56e6184d484e5b3f0f7ae8b1343f9b0dcb39baa720b3
@@ -2858,7 +2884,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.1
-    created: "2026-12-24T08:30:14.346010766Z"
+    created: "2026-12-24T08:53:53.709112039Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 4908bb96eb2cd25bbb72f4d2e7faebbdb2392775fed0fd1e46680ec1ac40b716
@@ -2883,7 +2909,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.8.0
-    created: "2026-12-24T08:30:14.344462718Z"
+    created: "2026-12-24T08:53:53.707869695Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: cfd8405bb63e8cc03b9b6c91111efae3b5c33d5bdf18632c1db14f4e53b8f4fd
@@ -2908,7 +2934,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.7.0
-    created: "2026-12-24T08:30:14.343089442Z"
+    created: "2026-12-24T08:53:53.706258836Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: dec890304739c4aa1624d73d5ec07f396d967fbf3799275172f394989632d88b
@@ -2933,7 +2959,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.6.10
-    created: "2026-12-24T08:30:14.329616506Z"
+    created: "2026-12-24T08:53:53.694539799Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: c76a0f65543dc86e1f2830277ac286384a0256feefc13bf5bb44e7b679e3d540
@@ -2958,7 +2984,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.6.9
-    created: "2026-12-24T08:30:14.341555812Z"
+    created: "2026-12-24T08:53:53.705164552Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: bf035aaec2265ca43dde5253abec6c5dd962763eaaa16d7ff074d343a89bbe06
@@ -2983,7 +3009,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.6.8
-    created: "2026-12-24T08:30:14.33991002Z"
+    created: "2026-12-24T08:53:53.70407162Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: b09c94e977606961831a827e91e29109dc7201037da43bafdbb7119afb9939cc
@@ -3008,7 +3034,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.6.7
-    created: "2026-12-24T08:30:14.338598801Z"
+    created: "2026-12-24T08:53:53.70301106Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 86193ff3046874eb3242fb96ea2c4d0c5cbc7ff47f26edde830707243498f486
@@ -3033,7 +3059,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.6.6
-    created: "2026-12-24T08:30:14.337439869Z"
+    created: "2026-12-24T08:53:53.701933407Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 3d17e99b51c36b13999c8b46b1316556bf9a335e30b7248e3dabc1582902fe1a
@@ -3058,7 +3084,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.6.5
-    created: "2026-12-24T08:30:14.336279224Z"
+    created: "2026-12-24T08:53:53.700783468Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 50da91ce1b24e2ecef5eede09a324a32aafa780f835120e3b66c1b06fcb4b07e
@@ -3083,7 +3109,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.6.4
-    created: "2026-12-24T08:30:14.335074446Z"
+    created: "2026-12-24T08:53:53.698594408Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: e91efda9c279525bef5c40747a94c48e4289fe0dbe8c98a017ac7d3868ac2050
@@ -3108,7 +3134,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.6.3
-    created: "2026-12-24T08:30:14.333723312Z"
+    created: "2026-12-24T08:53:53.696702519Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 36a9e1061585e6849a2fc2bcb7423f185fcd2e7eeea8d78e4c31c1ccadabb64c
@@ -3133,7 +3159,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.6.2
-    created: "2026-12-24T08:30:14.33071372Z"
+    created: "2026-12-24T08:53:53.695564573Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 680f0fbe7ab5128c888d37127249f671c836472e0ddd961c84b37f4660e444da
@@ -3158,7 +3184,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.6.1
-    created: "2026-12-24T08:30:14.328279247Z"
+    created: "2026-12-24T08:53:53.693454222Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: c584f8d53b14fd90831dc6197f0f66b39425e5fa72152f0c1962e7def85ede0d
@@ -3183,7 +3209,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.6.0
-    created: "2026-12-24T08:30:14.326875804Z"
+    created: "2026-12-24T08:53:53.692292871Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: ad79b0f07e546b558371d37a98c9f36af9921d1e28c7fa64f197f317738a25cc
@@ -3208,7 +3234,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.5.2
-    created: "2026-12-24T08:30:14.325701503Z"
+    created: "2026-12-24T08:53:53.691303855Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: b2e6f1658c57f9cc36b1718a8c403c79188b3fe342ae19bfee16244a18ff95ba
@@ -3233,7 +3259,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.0.2
-    created: "2026-12-24T08:30:14.324101658Z"
+    created: "2026-12-24T08:53:53.69018251Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 06f61a0e4ec5388c0f42e60a9e6ef6ca0a7c290c4273c3d5d4a11ed56d0bb283
@@ -3258,7 +3284,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.0.1
-    created: "2026-12-24T08:30:14.322676813Z"
+    created: "2026-12-24T08:53:53.689042961Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 70b3a904a0ef22b2b9bcdca51b128b2d0e8c5b612dd7682967d0cf1b20e8d7b4
@@ -3283,7 +3309,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.0.0
-    created: "2026-12-24T08:30:14.320965688Z"
+    created: "2026-12-24T08:53:53.687830583Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 7498357ded61d4c9499e5d97b9fd369ca8eeaa91b3254436d5712e57f9bda09e
@@ -3308,7 +3334,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 2.1.1
-    created: "2026-12-24T08:30:14.319609453Z"
+    created: "2026-12-24T08:53:53.685105863Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 6066164b6fce8cf50aa7a80a365a7a4470c82f63b0c6507035e266d1cc69c985
@@ -3333,7 +3359,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 2.1.0
-    created: "2026-12-24T08:30:14.316583602Z"
+    created: "2026-12-24T08:53:53.683993595Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 3dada17a318f3c163117a80943b83c304e24f6d96ca2289c3480ad10c44129b4
@@ -3358,7 +3384,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 2.0.4
-    created: "2026-12-24T08:30:14.314433045Z"
+    created: "2026-12-24T08:53:53.682834388Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: f12990b2ffda7b051d20fc378c00bcf341d3db7d3800fc2c004bf968c6a4d845
@@ -3383,7 +3409,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 2.0.3
-    created: "2026-12-24T08:30:14.312714786Z"
+    created: "2026-12-24T08:53:53.681694668Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 0d8ae4b19272f84aa2824345c7b85fe5e20391f26bced41d159c07ff9567b0fc
@@ -3408,7 +3434,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 2.0.2
-    created: "2026-12-24T08:30:14.311330518Z"
+    created: "2026-12-24T08:53:53.680521455Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 9cea7b32241446f77ddaf964593c450b8d2a8b843c4090e86aee37463f303929
@@ -3433,7 +3459,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 2.0.1
-    created: "2026-12-24T08:30:14.31009357Z"
+    created: "2026-12-24T08:53:53.679427932Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 7430b3fbe41b7bc093b707ff5d202c98bdc0e7d3e47ae63341941a92f3ec642d
@@ -3458,7 +3484,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 2.0.0
-    created: "2026-12-24T08:30:14.308383196Z"
+    created: "2026-12-24T08:53:53.678328529Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 00bc667597a2782b6d42274e883c461552263596befe3e5d528c804930da1e57
@@ -3483,7 +3509,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.24.1
-    created: "2026-12-24T08:30:14.2746823Z"
+    created: "2026-12-24T08:53:53.646108518Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 604be6e79d805c064323100f6bd676bbbb58fd5f001d8459aefe27e23e1785de
@@ -3508,7 +3534,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.24.0
-    created: "2026-12-24T08:30:14.272858472Z"
+    created: "2026-12-24T08:53:53.644953509Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 6b25425aa79d5df757ad0ba3a948a40a050791d80a5baf9816a94c49ae0195c7
@@ -3533,7 +3559,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.23.0
-    created: "2026-12-24T08:30:14.27153022Z"
+    created: "2026-12-24T08:53:53.643716395Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 699f7a1715060f5f856ce928d08ae5e6db4a019dae4aa1d4165ef5c91b054bc7
@@ -3558,7 +3584,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.22.1
-    created: "2026-12-24T08:30:14.27012818Z"
+    created: "2026-12-24T08:53:53.642420019Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: b675eac9ef4fa6ab80094443e690e82923cbf546a68693aff38a4edd5c9069f1
@@ -3583,7 +3609,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.22.0
-    created: "2026-12-24T08:30:14.268580032Z"
+    created: "2026-12-24T08:53:53.641111841Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 42ed064ff3516f33310d70cd4f66672595903741d11f625ef105d130681de25d
@@ -3608,7 +3634,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.21.1
-    created: "2026-12-24T08:30:14.266454914Z"
+    created: "2026-12-24T08:53:53.63982839Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: d6794e6fe0e230e64a24e7846247cb680e7665aee12c9df11656e0a40e0b99ec
@@ -3633,7 +3659,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.21.0
-    created: "2026-12-24T08:30:14.264579016Z"
+    created: "2026-12-24T08:53:53.638423981Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: eb217892e72da014b5d4981baba08f1e0bb41b00b7d21067c5c013519eaea59c
@@ -3658,7 +3684,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.20.0
-    created: "2026-12-24T08:30:14.262042931Z"
+    created: "2026-12-24T08:53:53.63694435Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 2cc0a6da11147cad2864fe2fff6e99180824deaef7e83a91c4efa8304056e3e1
@@ -3683,7 +3709,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.19.5
-    created: "2026-12-24T08:30:14.258789398Z"
+    created: "2026-12-24T08:53:53.631613714Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: f535cc4c4c6b2d82cee8a57e8dd24c597d7e99afd69affae5f65e4f1ad0e35bd
@@ -3708,7 +3734,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.19.4
-    created: "2026-12-24T08:30:14.257639805Z"
+    created: "2026-12-24T08:53:53.63040786Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: f1e60d383f676c1f67e7ce743b3c17aac83644de13548883dc35a36fa63cd730
@@ -3733,7 +3759,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.19.3
-    created: "2026-12-24T08:30:14.256498186Z"
+    created: "2026-12-24T08:53:53.629246038Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: ac09f487c1921c4560e4fba516b1b85c8565e884b61be9148fd91718c860d526
@@ -3758,7 +3784,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.19.2
-    created: "2026-12-24T08:30:14.255056641Z"
+    created: "2026-12-24T08:53:53.628217066Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 27ecb23ca53b88ee592b55bc8ac404dc68fd270d4e99c4a2c8489e516b23e9bb
@@ -3783,7 +3809,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.19.1
-    created: "2026-12-24T08:30:14.253625925Z"
+    created: "2026-12-24T08:53:53.627224103Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 9c647805e8dae1bbd095b332f722563ae343c511cee98e20d0cc601927e31377
@@ -3808,7 +3834,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.19.0
-    created: "2026-12-24T08:30:14.250925138Z"
+    created: "2026-12-24T08:53:53.626218807Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 1379ebfcca4b91daf998e5ff8098771793dba3691afd9502ee7e010558f562a5
@@ -3833,7 +3859,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.18.1
-    created: "2026-12-24T08:30:14.249659515Z"
+    created: "2026-12-24T08:53:53.625170079Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: cd207d83049480131dcb7ed195e73c735d6d017f21da7fb2ccafc4462ac91899
@@ -3858,7 +3884,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.18.0
-    created: "2026-12-24T08:30:14.248596985Z"
+    created: "2026-12-24T08:53:53.624093939Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 0c2ac0bf867f8e176429a1d431cfcedad4131dff28273b56f952f710805cbb46
@@ -3883,7 +3909,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.17.2
-    created: "2026-12-24T08:30:14.247375957Z"
+    created: "2026-12-24T08:53:53.621494895Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: b6e06ae282e2e8c0d668f2d18a50c831ff3b2e539c3f40f1437f82a7f98be5f9
@@ -3908,7 +3934,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.17.1
-    created: "2026-12-24T08:30:14.246157603Z"
+    created: "2026-12-24T08:53:53.620572395Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 06a6a216b37fd43c53e458e07cb2b3dceb94b53c599ef9a4c5aee2b678d914ad
@@ -3933,7 +3959,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.17.0
-    created: "2026-12-24T08:30:14.245011747Z"
+    created: "2026-12-24T08:53:53.619583439Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 32dba70c3532f793933fd1dba0bcb043a71a0d7b041fe14809fd6bf0d1843abb
@@ -3958,7 +3984,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.15.2
-    created: "2026-12-24T08:30:14.243805586Z"
+    created: "2026-12-24T08:53:53.618630793Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 889dae75f61f193cf51a2b994ce1918b8607c4aa6964eac8da266c4e306750f1
@@ -3983,7 +4009,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.15.1
-    created: "2026-12-24T08:30:14.24255432Z"
+    created: "2026-12-24T08:53:53.617676532Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 90f1e1f390170788ed14edf78bbef6e6419885667eaca4bf3944014c414143ab
@@ -4008,7 +4034,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.15.0
-    created: "2026-12-24T08:30:14.241358388Z"
+    created: "2026-12-24T08:53:53.616743763Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: b342196859769c08b1eed5b7faa1c7f1db7dcfb894aefc8619c9ce60ebced4c5
@@ -4033,7 +4059,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.14.1
-    created: "2026-12-24T08:30:14.239094958Z"
+    created: "2026-12-24T08:53:53.615765758Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 4fed3d0469b58836b561f2e241847973c0853ebb0737e2b9f9abf98d540a7936
@@ -4058,7 +4084,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.14.0
-    created: "2026-12-24T08:30:14.237545358Z"
+    created: "2026-12-24T08:53:53.614779648Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: f7c235dc2ab0bda1e5dcff691b0ea9819e6d8b4da0ef1b496624083427bb12d6
@@ -4083,7 +4109,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.13.2
-    created: "2026-12-24T08:30:14.236272061Z"
+    created: "2026-12-24T08:53:53.61371Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 49d5e782ccc46cb59da80aea7c47424a1054c10a662f4366538993788293f173
@@ -4108,7 +4134,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.13.1
-    created: "2026-12-24T08:30:14.235157462Z"
+    created: "2026-12-24T08:53:53.612514364Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: b586e9ebec9b94847b7029dfe3bdccbea4b0881b5b6e71ceb72ed8a314554f3b
@@ -4133,7 +4159,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.13.0
-    created: "2026-12-24T08:30:14.233905787Z"
+    created: "2026-12-24T08:53:53.610028335Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 1db3cd0424f757bb08a09cc53489829d066089ad83020601f235159438630204
@@ -4158,7 +4184,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.12.0
-    created: "2026-12-24T08:30:14.232737717Z"
+    created: "2026-12-24T08:53:53.608999745Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 972569bdd1f60e8be574726d56cc524e6b85cc1e2c19ca09efb5f56166ab827c
@@ -4183,7 +4209,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.11.1
-    created: "2026-12-24T08:30:14.231660751Z"
+    created: "2026-12-24T08:53:53.607929786Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 324b2cd9a0806a0f5edbfa5b7c8e89e20efd1b54ecf5361e6de56e6510dab659
@@ -4208,7 +4234,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.11.0
-    created: "2026-12-24T08:30:14.230434893Z"
+    created: "2026-12-24T08:53:53.606955668Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 6258ac21eab235c5ddd8128f54cfc3fb08c5062a40042cd5210d3e091cc39a38
@@ -4233,7 +4259,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.10.0
-    created: "2026-12-24T08:30:14.229144092Z"
+    created: "2026-12-24T08:53:53.605944531Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 8e20b9f8774bac66a4f6725b9b930351379cd67617216dd08e24d25769951c59
@@ -4258,7 +4284,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.8.1
-    created: "2026-12-24T08:30:14.306791035Z"
+    created: "2026-12-24T08:53:53.677234044Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: d45027ec1785782023d096ae1ae72a91f36dc135eef51267582b67d17e0b3fc8
@@ -4283,7 +4309,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.8.0
-    created: "2026-12-24T08:30:14.305626493Z"
+    created: "2026-12-24T08:53:53.676273261Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 4d05251fb5c937430e38977e481ed77b29665c9634f9f51ffde59ad23ae14ada
@@ -4308,7 +4334,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.7.1
-    created: "2026-12-24T08:30:14.303018902Z"
+    created: "2026-12-24T08:53:53.67435357Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 386fdd8fd208e0b79f3c160e4c246a674be3982e3f1610dd4ee2e74b57efd16e
@@ -4333,7 +4359,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.7.0
-    created: "2026-12-24T08:30:14.302057715Z"
+    created: "2026-12-24T08:53:53.672067277Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 1e6f42c1f37425afa09782a17135ece2bdd4e7ea972c160eaf4e6d3b72332659
@@ -4358,7 +4384,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.6.0
-    created: "2026-12-24T08:30:14.300921416Z"
+    created: "2026-12-24T08:53:53.670900897Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: e7aeb971566a03dd69b02d9339d934dc4bdb54ccd71aef1961688b98e9235918
@@ -4383,7 +4409,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.5.5
-    created: "2026-12-24T08:30:14.30000349Z"
+    created: "2026-12-24T08:53:53.669871985Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 34542dcc054bc7c79f2207560e52ce11472928fde2176a816cdcbbf1d6d3af61
@@ -4408,7 +4434,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.5.4
-    created: "2026-12-24T08:30:14.299065728Z"
+    created: "2026-12-24T08:53:53.668822256Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: d9d2c0acc132cbc2106098c10174b7586a1022ab9980894bf1c297455f337fb5
@@ -4433,7 +4459,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.5.3
-    created: "2026-12-24T08:30:14.298024949Z"
+    created: "2026-12-24T08:53:53.66769608Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 1df6e4cc6f76a93bf8314ffe6d80d95003bfdde51b46f67299216a1890a54bad
@@ -4458,7 +4484,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.5.2
-    created: "2026-12-24T08:30:14.296915813Z"
+    created: "2026-12-24T08:53:53.666661399Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 937264ae2db347808a62c9d30bf05a8294ccecea2711d0119a92f999382fce1a
@@ -4483,7 +4509,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.5.1
-    created: "2026-12-24T08:30:14.295847613Z"
+    created: "2026-12-24T08:53:53.665686159Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: c288f13fd8a0ae0aef181ba9706440c26aafc62c565eb5e3d1258e7a519a0ec7
@@ -4508,7 +4534,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.5.0
-    created: "2026-12-24T08:30:14.29484176Z"
+    created: "2026-12-24T08:53:53.664695941Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 1d59df809f1a58042b0187ed19715161ad59598053778f642d398da665ff93dd
@@ -4533,7 +4559,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.4.8
-    created: "2026-12-24T08:30:14.293641891Z"
+    created: "2026-12-24T08:53:53.66353966Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: e1a910ef197e505e94856749953037d74e3029862234c37ffd6ab739953513ce
@@ -4558,7 +4584,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.4.7
-    created: "2026-12-24T08:30:14.29090187Z"
+    created: "2026-12-24T08:53:53.662409939Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 23275c89d3e27d12ac8a174cf5d06ac6e9067b9315dc7520ec12a73740ad35af
@@ -4583,7 +4609,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.4.6
-    created: "2026-12-24T08:30:14.289593687Z"
+    created: "2026-12-24T08:53:53.660165424Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 159dc9428b8bc87da264e16e43efc6169a27b70451ec6a17e9f1c864fbb0d833
@@ -4608,7 +4634,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.4.5
-    created: "2026-12-24T08:30:14.288513193Z"
+    created: "2026-12-24T08:53:53.658984847Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: ef459960ef4b8d5952d3b1064241908933dad07f5d1445a8765c2d89fe7c5c04
@@ -4633,7 +4659,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.4.4
-    created: "2026-12-24T08:30:14.287382706Z"
+    created: "2026-12-24T08:53:53.657709291Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: b7debb57edcfb8ab38e47903b581cddc7a51cabd1914eb5f45c8919605333fa0
@@ -4658,7 +4684,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.4.3
-    created: "2026-12-24T08:30:14.286086776Z"
+    created: "2026-12-24T08:53:53.656557479Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 4f12ee806d091b73b054490a6794cc085e4c135a25f081b6eefa113758b36c30
@@ -4683,7 +4709,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.4.2
-    created: "2026-12-24T08:30:14.284656561Z"
+    created: "2026-12-24T08:53:53.655464928Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 640e4f994c96cd80df64eab697f4c442245b3467078adc4bcbafac931ce0d5c9
@@ -4708,7 +4734,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.4.1
-    created: "2026-12-24T08:30:14.283320895Z"
+    created: "2026-12-24T08:53:53.65425787Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 32b75cb56f49993fad8a0cbaf0356b2c9f2d80b9ab91e86090c389874c488856
@@ -4733,7 +4759,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.4.0
-    created: "2026-12-24T08:30:14.281885792Z"
+    created: "2026-12-24T08:53:53.653107651Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 5d1b74b0a8c0279a99e653a59ce563c57bcbcd2be686626adf43c2928379dc75
@@ -4758,7 +4784,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.3.2
-    created: "2026-12-24T08:30:14.280431932Z"
+    created: "2026-12-24T08:53:53.651568568Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 00ece8e823dd63a58c58ce2acfd2d805a8749f779ca009bc46b696b1db0849ac
@@ -4783,7 +4809,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.3.1
-    created: "2026-12-24T08:30:14.278668047Z"
+    created: "2026-12-24T08:53:53.650184917Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 17293f7f980306a887a97f29532a44c91004ac0d4b9438d809f51139454f4d9f
@@ -4808,7 +4834,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.3.0
-    created: "2026-12-24T08:30:14.275995774Z"
+    created: "2026-12-24T08:53:53.648400742Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 130a84ffb9d288cfae72b14b814e85d7721a362d95828cf0f81300601d284381
@@ -4833,7 +4859,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.2.4
-    created: "2026-12-24T08:30:14.260878549Z"
+    created: "2026-12-24T08:53:53.634024191Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 38d6235d1a8d370534ea65c123200a13039ab2bf7c5062f7b8477d26a1194b2c
@@ -4858,7 +4884,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 1.2.3
-    created: "2026-12-24T08:30:14.259844834Z"
+    created: "2026-12-24T08:53:53.632967869Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 1abb195257e4b4cb9a0b2a0ae9668ab710170bdba361e03ea2ea065fc1921683
@@ -4884,7 +4910,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.5.0
-    created: "2026-12-24T08:30:14.672889733Z"
+    created: "2026-12-24T08:53:54.013204027Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 10010031c2adee3d61f78ca25ac290b9861ac3c1957784341bdc304b65bcdd95
@@ -4909,7 +4935,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.35
-    created: "2026-12-24T08:30:14.662055877Z"
+    created: "2026-12-24T08:53:54.005136337Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 0e4b52153f58e6edcf870db5f1152c8e3df1a4045d46a8a8e9137a2362417f3b
@@ -4934,7 +4960,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.34
-    created: "2026-12-24T08:30:14.660883722Z"
+    created: "2026-12-24T08:53:54.004042925Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 6057c8bb8108e7467beab8c51c77bb5a42a5a9c0b29ede4c3dc893c2b8eeb00c
@@ -4959,7 +4985,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.32
-    created: "2026-12-24T08:30:14.659720912Z"
+    created: "2026-12-24T08:53:54.002818294Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 6cc0b8b7d42719d5d6146cd6066374991c45500ae26d18ed29e192d8857bdae5
@@ -4984,7 +5010,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.31
-    created: "2026-12-24T08:30:14.658546422Z"
+    created: "2026-12-24T08:53:54.000829563Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: ffc60f5e8c0be9eb8e7f0f4a3480eeae0ffc4fdd4fed39d39d5a4aab59ccfec0
@@ -5009,7 +5035,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.29
-    created: "2026-12-24T08:30:14.655985839Z"
+    created: "2026-12-24T08:53:53.997682787Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 0a681cc94ba8b910898910a32b76764913d3419e72bf4629b6853168e47d66e9
@@ -5034,7 +5060,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.28
-    created: "2026-12-24T08:30:14.653761704Z"
+    created: "2026-12-24T08:53:53.996540201Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: e139c74a076bf4fcba24053c571dcd2b342f7e34d54dc38da233c513a4bbe5c1
@@ -5059,7 +5085,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.26
-    created: "2026-12-24T08:30:14.651918438Z"
+    created: "2026-12-24T08:53:53.995456667Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: a0df351719a9ec4b0380381077b43d564a9552cc946f38a9b6edc956d306ff51
@@ -5084,7 +5110,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.24
-    created: "2026-12-24T08:30:14.650685066Z"
+    created: "2026-12-24T08:53:53.994312639Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 3778d97a678283a9008254d656ba338143eb16d6cc778dd12998bc47d2232d7b
@@ -5109,7 +5135,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.22
-    created: "2026-12-24T08:30:14.649283947Z"
+    created: "2026-12-24T08:53:53.993167589Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 4912408d4aa237043cce5153fc888b3935ca84cc2c314978b7ad079a129737b7
@@ -5134,7 +5160,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.21
-    created: "2026-12-24T08:30:14.647451792Z"
+    created: "2026-12-24T08:53:53.992019563Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: ab79d54a8825e5d61f1150e6b5b51506ab605db85945d7f8c9c859e58c17c791
@@ -5159,7 +5185,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.20
-    created: "2026-12-24T08:30:14.646061763Z"
+    created: "2026-12-24T08:53:53.990851529Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 26a04638a94ef3fcb2f32be682f4e1224dbbc4d12add799f0bed257436830b63
@@ -5184,7 +5210,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.19
-    created: "2026-12-24T08:30:14.643808223Z"
+    created: "2026-12-24T08:53:53.986553061Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 50f44b7075b8721f917bc11fad3c55f1c40f01cec9a5231b1b1f80f49ed846fc
@@ -5209,7 +5235,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.18
-    created: "2026-12-24T08:30:14.642676342Z"
+    created: "2026-12-24T08:53:53.985345073Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 05d086a22274c85644fb1e55d728bf6ab654c430a00a2edefa9a1eadc38db4f1
@@ -5234,7 +5260,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.17
-    created: "2026-12-24T08:30:14.641360734Z"
+    created: "2026-12-24T08:53:53.984093552Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 27d8039cd2cefc8a64c5b5411b0611d956a1c504acdbddca38779ead1da573f0
@@ -5259,7 +5285,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.16
-    created: "2026-12-24T08:30:14.638467333Z"
+    created: "2026-12-24T08:53:53.982975082Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 6278b1cb810e75baad2b24dac817498c1c0f7998ed2b1bf3c1f7cc48c70d9a49
@@ -5284,7 +5310,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.15
-    created: "2026-12-24T08:30:14.637262135Z"
+    created: "2026-12-24T08:53:53.981899863Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: c12bdd144f14522481ee0baaa2b5f30381c6045c4d98db9db6a2e7cd6f87e03e
@@ -5309,7 +5335,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.14
-    created: "2026-12-24T08:30:14.636007884Z"
+    created: "2026-12-24T08:53:53.980712383Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 10bc2113a8396614d1d6750ae57c7021f27ba932ccb6812f9d2d08e8841e6648
@@ -5334,7 +5360,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.13
-    created: "2026-12-24T08:30:14.634841026Z"
+    created: "2026-12-24T08:53:53.979520686Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 1c4f3a55916a81e24eb617ed6e251732fd8ba79489237b219e821c5d1930dbbe
@@ -5359,7 +5385,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.12
-    created: "2026-12-24T08:30:14.633708976Z"
+    created: "2026-12-24T08:53:53.978428646Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 80078694ead1966af3d953232a292c7fe634e75245b7ae74b6c23316fa123b3c
@@ -5384,7 +5410,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.11
-    created: "2026-12-24T08:30:14.632366748Z"
+    created: "2026-12-24T08:53:53.977227519Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 7113507bc88f7b9694b50cf5e83a1f8e04cd0596e6000e0cf47e52f789504870
@@ -5409,7 +5435,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.10
-    created: "2026-12-24T08:30:14.630863485Z"
+    created: "2026-12-24T08:53:53.976030241Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: d57a18ad8e1a191c5edc9caafa349de97d2cebb354e6796f25a6e75123b0250e
@@ -5434,7 +5460,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.9
-    created: "2026-12-24T08:30:14.671177606Z"
+    created: "2026-12-24T08:53:54.01175351Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: dd6d8011dd8844b5c9786e170da5154d6c2be1ca2cd9d51cd949155181299b3e
@@ -5459,7 +5485,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.8
-    created: "2026-12-24T08:30:14.669546932Z"
+    created: "2026-12-24T08:53:54.010630501Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: fdc14b3e45ab276651d95152fd0f5d367caf1df34bd4ece101dfa444fe485bf3
@@ -5484,7 +5510,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.7
-    created: "2026-12-24T08:30:14.666977043Z"
+    created: "2026-12-24T08:53:54.009456296Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 5bc69edd58f87f4cfc9eb6f8caf6f7fc446be295ecb43088ad4fc93396f77163
@@ -5509,7 +5535,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.6
-    created: "2026-12-24T08:30:14.665746396Z"
+    created: "2026-12-24T08:53:54.008396768Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: ec226575073a5375d2b004c0081c4dbd5a9864f01ccde9c992358edc7c8a518e
@@ -5534,7 +5560,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.5
-    created: "2026-12-24T08:30:14.664524285Z"
+    created: "2026-12-24T08:53:54.007293727Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: ebea6ca860b1f07bf41d1cd83f408cda4659c33b376f0ac2eb79ececdc7e07ea
@@ -5559,7 +5585,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.4
-    created: "2026-12-24T08:30:14.663402383Z"
+    created: "2026-12-24T08:53:54.006222597Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: b21246d660028bdb2920b2d909002c4aa9cbe0e51ab6b76d605ba385bdf7f566
@@ -5584,7 +5610,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.3
-    created: "2026-12-24T08:30:14.657351182Z"
+    created: "2026-12-24T08:53:53.998807669Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: f11509ecb463718ca57aec4b94891eb8795fd89ae28a2240b897f3081aaced0f
@@ -5609,7 +5635,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.2
-    created: "2026-12-24T08:30:14.644899837Z"
+    created: "2026-12-24T08:53:53.989658319Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 9b65d1cc2b66f78ef93d1b349de638e5c9c7a88e36d89c744aa4a080248fabf6
@@ -5634,7 +5660,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.1
-    created: "2026-12-24T08:30:14.629282956Z"
+    created: "2026-12-24T08:53:53.973266718Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 427bee748a5e46f4c7a9785e6d3e3dcc8a81e24fccca74fce2ff187b7824d449
@@ -5659,7 +5685,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.4.0
-    created: "2026-12-24T08:30:14.628229445Z"
+    created: "2026-12-24T08:53:53.972013774Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: ad496c316f93876b6bcb3bcf77c7b38177205656b66a9fb631d59771ebd42bb3
@@ -5684,7 +5710,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.3.0
-    created: "2026-12-24T08:30:14.627004388Z"
+    created: "2026-12-24T08:53:53.970900344Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 30f0d6f4b68ddbdd0194b80c4866d61072c4cae8d3ebb0756591cff846e4c038
@@ -5709,7 +5735,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.28
-    created: "2026-12-24T08:30:14.615273075Z"
+    created: "2026-12-24T08:53:53.957005902Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: e3409ffa720da873023608f5ebb25d53d980c2a0ce946d69af94bb9d9a9ca460
@@ -5734,7 +5760,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.27
-    created: "2026-12-24T08:30:14.614176683Z"
+    created: "2026-12-24T08:53:53.955440189Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: a53642acd617054cd12b4655ceb588be3ee45bbfb5a10c11d2123777aebbc0fb
@@ -5759,7 +5785,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.26
-    created: "2026-12-24T08:30:14.612178003Z"
+    created: "2026-12-24T08:53:53.953968593Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 7b44d8a8002698943eb109f2b32b0eb708edd57d76611d500601c4c09c60b70e
@@ -5784,7 +5810,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.25
-    created: "2026-12-24T08:30:14.610185235Z"
+    created: "2026-12-24T08:53:53.952798686Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: e922d8ef3a88b2d08aa3cd647fa36c2be06bab8da1ef31515a2cf5c28c5eae67
@@ -5809,7 +5835,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.24
-    created: "2026-12-24T08:30:14.608879235Z"
+    created: "2026-12-24T08:53:53.951624551Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 49f52b5411e5443ffdb327f783a40a37e51b0c23acf3a8b0149ff2609cb3d0f9
@@ -5834,7 +5860,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.23
-    created: "2026-12-24T08:30:14.607743778Z"
+    created: "2026-12-24T08:53:53.950401995Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 209ed727d8e0a7e0e580397c6aef9fb790945a0dd13063ffc6bc26fcf844fe5a
@@ -5859,7 +5885,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.22
-    created: "2026-12-24T08:30:14.606526757Z"
+    created: "2026-12-24T08:53:53.94909015Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 31dec64870fd6a86d8394add3fa217ad96caac31923e0cf5f0f9b104de8ead4f
@@ -5884,7 +5910,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.21
-    created: "2026-12-24T08:30:14.604975714Z"
+    created: "2026-12-24T08:53:53.947608836Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 863bc643dccfbb3ff56ecd8dbc69bca28ea12db53a719c14e1097606ead365e5
@@ -5909,7 +5935,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.20
-    created: "2026-12-24T08:30:14.603664144Z"
+    created: "2026-12-24T08:53:53.94621128Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: cd3c808d60f2e85d3e30c283b620efc1017375460033f3681f4638add3658d10
@@ -5934,7 +5960,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.19
-    created: "2026-12-24T08:30:14.601232816Z"
+    created: "2026-12-24T08:53:53.942361777Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: b6282657efc7ba27035e345b12e7b51239e18c2422406ee45e385363a3062c48
@@ -5959,7 +5985,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.18
-    created: "2026-12-24T08:30:14.599913472Z"
+    created: "2026-12-24T08:53:53.941145844Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 0ee12361fad2ef6b9db0e6c4b1b8ff73f36fef5d108fb3a59726f580a461bcab
@@ -5984,7 +6010,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.17
-    created: "2026-12-24T08:30:14.596662504Z"
+    created: "2026-12-24T08:53:53.939531609Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: e67202722c99757096cdcf46da590a0fbadbf2d6575ef0f19f2741ab916cda56
@@ -6009,7 +6035,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.16
-    created: "2026-12-24T08:30:14.595511478Z"
+    created: "2026-12-24T08:53:53.938110548Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 47c3f09fa1a1d1547df775e9446a1f94454dc35aa11e894adaf71b803b221d14
@@ -6034,7 +6060,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.15
-    created: "2026-12-24T08:30:14.594235596Z"
+    created: "2026-12-24T08:53:53.936441179Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 6bdb3a04d6cc9a23da7e398bcc1ba8871092ef65603413be0b777d6e51ae433d
@@ -6059,7 +6085,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.14
-    created: "2026-12-24T08:30:14.59300534Z"
+    created: "2026-12-24T08:53:53.935116881Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 25fef798317b2f0e0c330526cb6177a5ba1299fa89deaaa0524163b99f6f8d3e
@@ -6084,7 +6110,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.13
-    created: "2026-12-24T08:30:14.591535439Z"
+    created: "2026-12-24T08:53:53.933577456Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 822f667572459de24723776a6a29404488d8ece427d5c8b5e14c5ecf9a8d8ed1
@@ -6109,7 +6135,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.12
-    created: "2026-12-24T08:30:14.589742319Z"
+    created: "2026-12-24T08:53:53.932093187Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: dc2c6829ad624a203e073ae331cb69ce6bc02daadf7b625ebcc7348b2b0bbb2c
@@ -6134,7 +6160,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.11
-    created: "2026-12-24T08:30:14.588322825Z"
+    created: "2026-12-24T08:53:53.92903607Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: b2d8184ebe66f8094a724fb96a20320eabafdbbc387c51e19e161d71f45169df
@@ -6159,7 +6185,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.10
-    created: "2026-12-24T08:30:14.587128177Z"
+    created: "2026-12-24T08:53:53.927794067Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 76fae938da9cb24d44996083db2522df7a5e5e30e6440a6ba843723c9a220326
@@ -6184,7 +6210,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.9
-    created: "2026-12-24T08:30:14.624392419Z"
+    created: "2026-12-24T08:53:53.969208592Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: b7d1f9317ac8fbbf1201ddc695c9dec4ed9ba7002291b980e1353714e86a1c7c
@@ -6209,7 +6235,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.8
-    created: "2026-12-24T08:30:14.623255279Z"
+    created: "2026-12-24T08:53:53.96760167Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: d4d2d33b04a0c11dffcf4d127345045507a2e7b25a3306672636282815eb36b2
@@ -6234,7 +6260,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.7
-    created: "2026-12-24T08:30:14.622115434Z"
+    created: "2026-12-24T08:53:53.966129734Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: d503177ff3a7530dae4dc12a4dd60836d701a23a1c7ad9452e201e8644281c9d
@@ -6259,7 +6285,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.6
-    created: "2026-12-24T08:30:14.620932177Z"
+    created: "2026-12-24T08:53:53.964438223Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 6cdad346ff938d2b42ace172b11f49dffa35cfedf014a6d3e51b96dd6a2a9e10
@@ -6284,7 +6310,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.5
-    created: "2026-12-24T08:30:14.619365524Z"
+    created: "2026-12-24T08:53:53.96310593Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 10ab141c9172ee24f41cc98fe281291ce5b78d93359c03f55989bb7393db6bc7
@@ -6309,7 +6335,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.4
-    created: "2026-12-24T08:30:14.618005812Z"
+    created: "2026-12-24T08:53:53.961544323Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: cd355a0f6002043d030952b4ec58e02a433b5cce7b9d667599e13362bc7978aa
@@ -6334,7 +6360,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.3
-    created: "2026-12-24T08:30:14.616758024Z"
+    created: "2026-12-24T08:53:53.958204284Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 865de9ed835af6962d0299c7f39249790adc9e37c2d207004a462c6f00d7e9a1
@@ -6359,7 +6385,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.2
-    created: "2026-12-24T08:30:14.602332206Z"
+    created: "2026-12-24T08:53:53.943771557Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 4b785a8393576f61e25602f2213c0f3514a0e20253ee0a7c0aa4b24c2953841b
@@ -6384,7 +6410,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.1
-    created: "2026-12-24T08:30:14.585904131Z"
+    created: "2026-12-24T08:53:53.926289589Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 0b4f0019b56db665d5d9094c75bfe232f9deba1107f919409562b11acf9d1214
@@ -6409,7 +6435,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.2.0
-    created: "2026-12-24T08:30:14.583927794Z"
+    created: "2026-12-24T08:53:53.92507621Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 5798733041dacd9d7bd7aa56c0dc08fca5db17b600e4651430b6d6666e54bdaa
@@ -6434,7 +6460,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.1.2
-    created: "2026-12-24T08:30:14.581940096Z"
+    created: "2026-12-24T08:53:53.923700284Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: a21c34133dbe78284eef5758b189083f363a14111628028fd23e9cfad5843e4b
@@ -6459,7 +6485,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.1.1
-    created: "2026-12-24T08:30:14.580565617Z"
+    created: "2026-12-24T08:53:53.922461617Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: b9cd9cd00a611df932f68fe81215eee3c2af5f1afa343afe65f7aad5e9675204
@@ -6484,7 +6510,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.1.0
-    created: "2026-12-24T08:30:14.579249698Z"
+    created: "2026-12-24T08:53:53.921178127Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 2705b05e6597e2039e436a8e66457bbda620177a2066d01d3b15cc2064966f78
@@ -6509,7 +6535,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.0.11
-    created: "2026-12-24T08:30:14.565872343Z"
+    created: "2026-12-24T08:53:53.908204282Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 2137a3034fe006e0888a87970c4668b3246d383326cd0d499e993bc7c919ff19
@@ -6534,7 +6560,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.0.10
-    created: "2026-12-24T08:30:14.564430878Z"
+    created: "2026-12-24T08:53:53.907060304Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 9b1b4e7c1fc919291811713cb25f1162afe810932e3e4f27f6c00f3d4597471f
@@ -6559,7 +6585,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.0.9
-    created: "2026-12-24T08:30:14.577781031Z"
+    created: "2026-12-24T08:53:53.919814103Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 6cef167d6b7409a7e303c66fa26c052ac9f0b4901f09e29d1d0203332d655a79
@@ -6584,7 +6610,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.0.8
-    created: "2026-12-24T08:30:14.576322273Z"
+    created: "2026-12-24T08:53:53.91813732Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 35938756c53080597171f4dd45db8cf5199ae705bca49165776bc69cad8a31f6
@@ -6609,7 +6635,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.0.7
-    created: "2026-12-24T08:30:14.574859447Z"
+    created: "2026-12-24T08:53:53.916542442Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 145f0a22c978f271980782987ce7758ce9a0aa335d8876d97135fb18afd666c8
@@ -6634,7 +6660,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.0.6
-    created: "2026-12-24T08:30:14.573224636Z"
+    created: "2026-12-24T08:53:53.91352577Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 45d290c8933033cb6c777951265fde782b1bceaa0d0307ec5cc17679731045e7
@@ -6659,7 +6685,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.0.5
-    created: "2026-12-24T08:30:14.571674836Z"
+    created: "2026-12-24T08:53:53.911851973Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 80fd4d837b9f5ef460062cedd3712d3fca3da7cd83c885d2a67777738dfe774d
@@ -6684,7 +6710,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.0.4
-    created: "2026-12-24T08:30:14.57037077Z"
+    created: "2026-12-24T08:53:53.910498931Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: 3f423b3f94aa309327486e381f0dabb3ebe64057c14dd60cdfedf5d305cd387e
@@ -6709,7 +6735,7 @@ entries:
       category: Security
     apiVersion: v2
     appVersion: 3.0.3
-    created: "2026-12-24T08:30:14.567971162Z"
+    created: "2026-12-24T08:53:53.909274782Z"
     description: A Helm chart for S3 Encryption Proxy - transparent S3 encryption/decryption
       proxy
     digest: b9241b5e3bb54bfb62aec4fa81ffb9def2b469b4ea24684408278874c5b13af2
@@ -6730,4 +6756,4 @@ entries:
     urls:
     - https://guided-traffic.github.io/s3-encryption-proxy/s3-encryption-proxy-helm-3.0.3.tgz
     version: 3.0.3
-generated: "2026-12-24T08:30:14.227638094Z"
+generated: "2026-12-24T08:53:53.60471963Z"
