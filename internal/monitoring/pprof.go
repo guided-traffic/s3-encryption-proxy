@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 	"net/http"
-	"net/http/pprof"
+	"net/http/pprof" // #nosec G108 - its init registers on http.DefaultServeMux, which no listener of this process serves
 	"time"
 
 	"github.com/sirupsen/logrus"
